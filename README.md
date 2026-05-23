@@ -152,14 +152,21 @@ http://localhost:8501
 
 ## Screenshots
 
-Add app screenshots to the `screenshots/` folder after running the Streamlit app.
+### Home Screen
 
-Suggested screenshots:
+![Weather Prediction App Home Screen](screenshots/home-screen.png)
 
-- Home screen
-- Sunny prediction
-- Rainy prediction
-- Cloudy prediction
+### Sunny Prediction
+
+![Sunny Weather Prediction](screenshots/sunny-prediction.png)
+
+### Cloudy Prediction
+
+![Cloudy Weather Prediction](screenshots/cloudy-prediction.png)
+
+### Rainy Prediction
+
+![Rainy Weather Prediction](screenshots/rainy-prediction.png)
 
 ## How It Works
 
